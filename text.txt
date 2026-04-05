@@ -1,0 +1,5 @@
+bag 
+shoes
+books
+pens 
+pencils
